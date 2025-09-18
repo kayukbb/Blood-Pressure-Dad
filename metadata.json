@@ -1,0 +1,7 @@
+{
+  "name": "智能血壓健康助手",
+  "description": "一個使用 AI 技術記錄和分析血壓讀數及用藥時間的應用程式，並提供專業健康建議。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
